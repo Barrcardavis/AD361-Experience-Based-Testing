@@ -20,7 +20,8 @@ Investigate whether the booking feature correctly validates user input and creat
 
 ### Step 3: Checklist-Based Testing
 
-![alt text](image.png)
+<img width="686" height="308" alt="image" src="https://github.com/user-attachments/assets/22e76d40-3ea6-45df-a150-7074e68e7e8e" />
+
 
 ### Step 4: Acceptance Testing
 
