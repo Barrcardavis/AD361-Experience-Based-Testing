@@ -23,6 +23,7 @@ Investigate whether the booking feature correctly validates user input and creat
 <img width="686" height="308" alt="image" src="https://github.com/user-attachments/assets/22e76d40-3ea6-45df-a150-7074e68e7e8e" />
 
 
-### Step 4: Acceptance Testing
+### Step 4: Final Acceptance Testing Table
 
-![alt text](image-2.png)
+<img width="774" height="486" alt="image" src="https://github.com/user-attachments/assets/3843624f-08cf-4c5d-8962-3b0de5c3d23a" />
+
