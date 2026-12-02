@@ -15,7 +15,8 @@ Investigate whether the booking feature correctly validates user input and creat
 
 #### Exploratory Testing Notes
 
-![alt text](image-1.png)
+<img width="684" height="383" alt="image" src="https://github.com/user-attachments/assets/7b9b45b2-b219-4d99-97f0-4ebecabaa938" />
+
 
 ### Step 3: Checklist-Based Testing
 
