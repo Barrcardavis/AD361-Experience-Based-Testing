@@ -1,0 +1,26 @@
+## Learning Practice: Experience-Based Testing
+### Step 1: Error Guessing
+#### Feature Selected
+
+Creating a Booking
+
+##### Three Things That Might Go Wrong
+1. The system may allow overlapping bookings for the same property.
+2. The booking form may accept invalid guest counts.
+3. The total cost may not update correctly when dates change.
+
+### Step 2: Exploratory Testing
+#### Testing Charter
+Investigate whether the booking feature correctly validates user input and creates reservations under different conditions.
+
+#### Exploratory Testing Notes
+
+![alt text](image-1.png)
+
+### Step 3: Checklist-Based Testing
+
+![alt text](image.png)
+
+### Step 4: Acceptance Testing
+
+![alt text](image-2.png)
